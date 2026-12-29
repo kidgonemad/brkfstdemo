@@ -865,3 +865,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .FeaturedProducts-grid .fpc-eyebrow{opacity:.85}
   .FeaturedProducts-grid .fpc-rule{opacity:.45}
 }
+
+/* The support row held two half tiles, garden and contact. Garden is gone,
+   so contact takes the whole row rather than leaving six empty columns. */
+.FeaturedProductsCard.full{grid-column:span 12}
